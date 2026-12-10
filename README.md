@@ -7,4 +7,4 @@ Logo images for the RunFocus Garmin watch face ("로고 이미지 주소" settin
 
 Paste this address into Connect IQ app → RunFocus → Settings → 로고 이미지 주소:
 
-https://raw.githubusercontent.com/makeyouhigh/runfocus-logo/main/opencare_logo.png
+https://raw.githubusercontent.com/garmin-forerunner-logos/runfocus-logo/main/opencare_logo.png
